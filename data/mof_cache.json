@@ -2,9 +2,9 @@
   "JP_JGB_2Y": {
     "source_id": "jgb:2Y",
     "schedule": "daily",
-    "last_fetched": "2026-11-28T10:43:10.046158",
-    "last_observation": "2026-11-26",
-    "n_observations": 12986,
+    "last_fetched": "2026-11-30T18:00:59.417344",
+    "last_observation": "2026-11-27",
+    "n_observations": 12987,
     "data": {
       "1974-09-24": 9.362,
       "1974-09-25": 9.364,
@@ -12991,15 +12991,16 @@
       "2026-11-20": 1.826,
       "2026-11-24": 1.783,
       "2026-11-25": 1.731,
-      "2026-11-26": 1.747
+      "2026-11-26": 1.747,
+      "2026-11-27": 1.761
     }
   },
   "JP_JGB_10Y_D": {
     "source_id": "jgb:10Y",
     "schedule": "daily",
-    "last_fetched": "2026-11-28T10:43:10.113821",
-    "last_observation": "2026-11-26",
-    "n_observations": 9986,
+    "last_fetched": "2026-11-30T18:00:59.483030",
+    "last_observation": "2026-11-27",
+    "n_observations": 9987,
     "data": {
       "1986-07-05": 5.103,
       "1986-07-07": 5.091,
@@ -22986,13 +22987,14 @@
       "2026-11-20": 2.838,
       "2026-11-24": 2.781,
       "2026-11-25": 2.713,
-      "2026-11-26": 2.704
+      "2026-11-26": 2.704,
+      "2026-11-27": 2.709
     }
   },
   "JP_FLOWS_NONRES_EQ": {
     "source_id": "flows:nonres_equity_net",
     "schedule": "weekly",
-    "last_fetched": "2026-11-28T10:43:11.112393",
+    "last_fetched": "2026-11-30T18:01:00.506691",
     "last_observation": "2026-11-21",
     "n_observations": 1125,
     "data": {
@@ -24126,7 +24128,7 @@
   "JP_FLOWS_RES_LTDEBT": {
     "source_id": "flows:res_ltdebt_net",
     "schedule": "weekly",
-    "last_fetched": "2026-11-28T10:43:11.126626",
+    "last_fetched": "2026-11-30T18:01:00.519323",
     "last_observation": "2026-11-21",
     "n_observations": 1125,
     "data": {
