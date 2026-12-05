@@ -2,7 +2,7 @@
   "JP_RGDP": {
     "source_id": "JPNRGDPEXP",
     "schedule": "quarterly",
-    "last_fetched": "2026-11-30T17:59:58.058970",
+    "last_fetched": "2026-12-05T10:59:46.550983",
     "last_observation": "2026-07-01",
     "n_observations": 131,
     "data": {
@@ -142,7 +142,7 @@
   "JP_INDPRO": {
     "source_id": "JPNPRINTO01GYSAM",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T17:59:58.520649",
+    "last_fetched": "2026-12-05T10:59:46.892434",
     "last_observation": "2026-09-01",
     "n_observations": 849,
     "data": {
@@ -1000,7 +1000,7 @@
   "JP_RETAIL": {
     "source_id": "JPNSLRTTO01GYSAM",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T17:59:58.975313",
+    "last_fetched": "2026-12-05T10:59:47.269590",
     "last_observation": "2026-08-01",
     "n_observations": 848,
     "data": {
@@ -1857,7 +1857,7 @@
   "JP_UNRATE": {
     "source_id": "LRUN64TTJPM156S",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T17:59:59.430715",
+    "last_fetched": "2026-12-05T10:59:47.728309",
     "last_observation": "2026-09-01",
     "n_observations": 681,
     "data": {
@@ -2547,7 +2547,7 @@
   "JP_EARNINGS_MFG": {
     "source_id": "LCEAMN01JPM659S",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T17:59:59.875640",
+    "last_fetched": "2026-12-05T10:59:48.106972",
     "last_observation": "2026-08-01",
     "n_observations": 848,
     "data": {
@@ -3404,7 +3404,7 @@
   "JP_CREDIT_GDP_NFC": {
     "source_id": "QJPNAM770A",
     "schedule": "quarterly",
-    "last_fetched": "2026-11-30T18:00:02.921116",
+    "last_fetched": "2026-12-05T10:59:48.401346",
     "last_observation": "2026-01-01",
     "n_observations": 246,
     "data": {
@@ -3659,7 +3659,7 @@
   "JP_CREDIT_GDP_HH": {
     "source_id": "QJPHAM770A",
     "schedule": "quarterly",
-    "last_fetched": "2026-11-30T18:00:07.670786",
+    "last_fetched": "2026-12-05T10:59:48.695537",
     "last_observation": "2026-01-01",
     "n_observations": 246,
     "data": {
@@ -3914,7 +3914,7 @@
   "JP_10Y": {
     "source_id": "IRLTLT01JPM156N",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:12.138104",
+    "last_fetched": "2026-12-05T10:59:49.057636",
     "last_observation": "2026-10-01",
     "n_observations": 454,
     "data": {
@@ -4377,7 +4377,7 @@
   "JP_TRADE_BAL": {
     "source_id": "XTNTVA01JPM664S",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:15.760573",
+    "last_fetched": "2026-12-05T10:59:49.385074",
     "last_observation": "2026-09-01",
     "n_observations": 861,
     "data": {
@@ -5247,7 +5247,7 @@
   "JP_EXPORTS": {
     "source_id": "XTEXVA01JPM667S",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:19.246424",
+    "last_fetched": "2026-12-05T10:59:49.790011",
     "last_observation": "2026-09-01",
     "n_observations": 837,
     "data": {
@@ -6093,7 +6093,7 @@
   "JP_RPPI": {
     "source_id": "QJPN628BIS",
     "schedule": "quarterly",
-    "last_fetched": "2026-11-30T18:00:22.990702",
+    "last_fetched": "2026-12-05T10:59:50.069962",
     "last_observation": "2025-10-01",
     "n_observations": 284,
     "data": {
@@ -6386,7 +6386,7 @@
   "JP_GOV_DEBT": {
     "source_id": "GGGDTAJPA188N",
     "schedule": "annually",
-    "last_fetched": "2026-11-30T18:00:29.022727",
+    "last_fetched": "2026-12-05T10:59:50.399323",
     "last_observation": "2023-01-01",
     "n_observations": 44,
     "data": {
@@ -6439,7 +6439,7 @@
   "JP_GOV_BAL": {
     "source_id": "GGNLBAJPA188N",
     "schedule": "annually",
-    "last_fetched": "2026-11-30T18:00:31.334639",
+    "last_fetched": "2026-12-05T10:59:50.648325",
     "last_observation": "2023-01-01",
     "n_observations": 44,
     "data": {
@@ -6492,7 +6492,7 @@
   "JP_CREDIT_GDP_PNF": {
     "source_id": "QJPPAM770A",
     "schedule": "quarterly",
-    "last_fetched": "2026-11-30T18:00:33.845725",
+    "last_fetched": "2026-12-05T10:59:50.926298",
     "last_observation": "2026-01-01",
     "n_observations": 246,
     "data": {
@@ -6747,7 +6747,7 @@
   "JP_CALL_RATE": {
     "source_id": "IRSTCI01JPM156N",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:35.544889",
+    "last_fetched": "2026-12-05T10:59:51.240131",
     "last_observation": "2026-10-01",
     "n_observations": 496,
     "data": {
@@ -7252,7 +7252,7 @@
   "JP_TIBOR3M": {
     "source_id": "IR3TIB01JPM156N",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:37.640279",
+    "last_fetched": "2026-12-05T10:59:51.512033",
     "last_observation": "2026-09-01",
     "n_observations": 294,
     "data": {
@@ -7555,7 +7555,7 @@
   "JP_USDJPY": {
     "source_id": "DEXJPUS",
     "schedule": "daily",
-    "last_fetched": "2026-12-05T06:01:30.918053",
+    "last_fetched": "2026-12-05T10:59:52.734573",
     "last_observation": "2026-11-23",
     "n_observations": 14009,
     "data": {
@@ -21573,7 +21573,7 @@
   "JP_REER": {
     "source_id": "RBJPBIS",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:43.198937",
+    "last_fetched": "2026-12-05T10:59:52.996472",
     "last_observation": "2026-10-01",
     "n_observations": 394,
     "data": {
@@ -21976,9 +21976,9 @@
   "JP_BOJ_ASSETS": {
     "source_id": "JPNASSETS",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:44.681806",
-    "last_observation": "2026-10-01",
-    "n_observations": 343,
+    "last_fetched": "2026-12-05T10:59:53.282222",
+    "last_observation": "2026-11-01",
+    "n_observations": 344,
     "data": {
       "1998-04-01": 800652.0,
       "1998-05-01": 771888.0,
@@ -22321,14 +22321,15 @@
       "2026-06-01": 6395509.0,
       "2026-07-01": 6442957.0,
       "2026-08-01": 6446620.0,
-      "2026-09-01": 6250253.0,
-      "2026-10-01": 6261882.0
+      "2026-09-01": 6255109.0,
+      "2026-10-01": 6261882.0,
+      "2026-11-01": 6274633.0
     }
   },
   "JP_NIKKEI": {
     "source_id": "NIKKEI225",
     "schedule": "daily",
-    "last_fetched": "2026-12-05T06:01:36.544380",
+    "last_fetched": "2026-12-05T10:59:54.985284",
     "last_observation": "2026-12-04",
     "n_observations": 19253,
     "data": {
@@ -41590,7 +41591,7 @@
   "US_2Y": {
     "source_id": "DGS2",
     "schedule": "daily",
-    "last_fetched": "2026-12-05T06:01:37.726214",
+    "last_fetched": "2026-12-05T10:59:56.279045",
     "last_observation": "2026-12-03",
     "n_observations": 12623,
     "data": {
@@ -54222,7 +54223,7 @@
   "US_10Y": {
     "source_id": "DGS10",
     "schedule": "daily",
-    "last_fetched": "2026-12-05T06:01:39.894338",
+    "last_fetched": "2026-12-05T10:59:57.623002",
     "last_observation": "2026-12-03",
     "n_observations": 16215,
     "data": {
@@ -70446,7 +70447,7 @@
   "JP_EMPLOYED": {
     "source_id": "LFEMTTTTJPM647S",
     "schedule": "monthly",
-    "last_fetched": "2026-11-30T18:00:56.604204",
+    "last_fetched": "2026-12-05T10:59:57.989974",
     "last_observation": "2026-09-01",
     "n_observations": 861,
     "data": {

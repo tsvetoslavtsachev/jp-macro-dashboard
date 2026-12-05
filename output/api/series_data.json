@@ -1,6 +1,6 @@
 {
   "region": "JP",
-  "last_updated": "2026-12-05T06:01:50.148983Z",
+  "last_updated": "2026-12-05T11:00:24.940557Z",
   "years_included": 10,
   "series_count": 39,
   "series": {
@@ -139,7 +139,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": 2.1653543307,
         "yoy_change": 1.869204281341632,
         "percentile": 77.7,
@@ -411,8 +411,8 @@
       },
       "latest": {
         "date": "2026-08-01",
-        "stale": false,
-        "periods_behind": 2,
+        "stale": true,
+        "periods_behind": 3,
         "value": 0.9793311391,
         "yoy_change": 4.1105488397,
         "percentile": 65.3,
@@ -683,7 +683,7 @@
       "latest": {
         "date": "2026-10-01",
         "stale": false,
-        "periods_behind": 0,
+        "periods_behind": 1,
         "value": 2.482269503546086,
         "yoy_change": null,
         "percentile": 67.8,
@@ -958,7 +958,7 @@
       "latest": {
         "date": "2026-10-01",
         "stale": false,
-        "periods_behind": 0,
+        "periods_behind": 1,
         "value": 2.2301516503122176,
         "yoy_change": null,
         "percentile": 66.9,
@@ -1233,7 +1233,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": 2.5,
         "yoy_change": -20.000000000000018,
         "percentile": 6.6,
@@ -1505,8 +1505,8 @@
       },
       "latest": {
         "date": "2026-08-01",
-        "stale": false,
-        "periods_behind": 2,
+        "stale": true,
+        "periods_behind": 3,
         "value": 5.4625550661,
         "yoy_change": 1.5248261283714801,
         "percentile": 96.7,
@@ -2003,7 +2003,7 @@
       "latest": {
         "date": "2026-10-01",
         "stale": false,
-        "periods_behind": 0,
+        "periods_behind": 1,
         "value": 2.755,
         "yoy_change": 109.99999999999999,
         "percentile": 96.7,
@@ -2278,7 +2278,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": -703967000000.0,
         "yoy_change": -433928000000.0,
         "percentile": 20.7,
@@ -2551,7 +2551,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": 10.411235118092034,
         "yoy_change": null,
         "percentile": 84.3,
@@ -2824,7 +2824,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": 23722.97844844,
         "yoy_change": -20034.64143042,
         "percentile": 69.4,
@@ -3308,7 +3308,7 @@
       "latest": {
         "date": "2026-10-01",
         "stale": false,
-        "periods_behind": 0,
+        "periods_behind": 1,
         "value": 7.126076742364917,
         "yoy_change": null,
         "percentile": 68.6,
@@ -3485,7 +3485,7 @@
       "latest": {
         "date": "2026-10-01",
         "stale": false,
-        "periods_behind": 0,
+        "periods_behind": 1,
         "value": 2.2421524663677195,
         "yoy_change": null,
         "percentile": 68.6,
@@ -3869,7 +3869,7 @@
       "latest": {
         "date": "2026-10-01",
         "stale": false,
-        "periods_behind": 0,
+        "periods_behind": 1,
         "value": 1.227,
         "yoy_change": 75.00000000000001,
         "percentile": 99.2,
@@ -4142,7 +4142,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": 1.68127,
         "yoy_change": 86.309,
         "percentile": 99.2,
@@ -9428,7 +9428,7 @@
       "latest": {
         "date": "2026-10-01",
         "stale": false,
-        "periods_behind": 0,
+        "periods_behind": 1,
         "value": 66.81,
         "yoy_change": -5.5822498586772245,
         "percentile": 5.8,
@@ -9699,19 +9699,19 @@
         "narrative_hint": "Източникът на глобална йенова ликвидност — QT темпото тук е другата половина на нормализацията, не само лихвата."
       },
       "latest": {
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "stale": false,
         "periods_behind": 0,
-        "value": 6261882.0,
-        "yoy_change": -10.075483733939617,
+        "value": 6274633.0,
+        "yoy_change": -10.098975713125169,
         "percentile": 36.4,
         "percentile_window": "10г",
         "z_score": null,
-        "z_raw": -0.866,
-        "health_z": -0.866,
+        "z_raw": -0.85,
+        "health_z": -0.85,
         "dev_sigma": null,
         "severity": null,
-        "score": 29.6,
+        "score": 29.9,
         "direction": null,
         "regime": null
       },
@@ -9834,7 +9834,8 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "values": [
           4819817.0,
@@ -9953,8 +9954,9 @@
           6395509.0,
           6442957.0,
           6446620.0,
-          6250253.0,
-          6261882.0
+          6255109.0,
+          6261882.0,
+          6274633.0
         ]
       }
     },
@@ -46756,7 +46758,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": 0.48280907095830106,
         "yoy_change": null,
         "percentile": 43.0,
@@ -47029,7 +47031,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": 35.4,
         "yoy_change": 0.0,
         "percentile": 34.7,
@@ -47302,7 +47304,7 @@
       "latest": {
         "date": "2026-09-01",
         "stale": false,
-        "periods_behind": 1,
+        "periods_behind": 2,
         "value": -2.4186643835616417,
         "yoy_change": null,
         "percentile": 53.7,
