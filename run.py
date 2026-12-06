@@ -27,6 +27,8 @@ sys.path.insert(0, str(BASE_DIR))
 
 from sources import build_adapters
 from sources.derived import derive_series
+from sources.archive_tail import apply_archive_tails
+import config
 from analysis.temperature import temperature
 from analysis.yen_segment import segment_lines, yen_segment
 from analysis.tension import annihilation, ratio_str
@@ -60,6 +62,15 @@ def _score_everything(force: bool = False) -> tuple[dict, dict, float | None, di
     """snapshot → лещови доклади → композит → режим. Единният път на всички команди."""
     adapters = build_adapters()
     snapshot = _build_snapshot(adapters, force=force)
+    # СОРТР1Й Р1: опашката от ценовия архив след последната дата на FRED
+    # (USDJPY), преди derive и скоринга; кешът на FRED остава чист.
+    snapshot, tails = apply_archive_tails(snapshot, SERIES_CATALOG, config.PRICE_ARCHIVE_ROOT)
+    for key, note in tails.items():
+        if note.get("added"):
+            print(f"[archive_tail] {key}: FRED до {note['base_last']}, "
+                  f"+{note['added']} дни от {note['archive']} ({note['tail_from']}..{note['tail_to']})")
+        else:
+            print(f"[archive_tail] {key}: без опашка ({note.get('reason') or 'FRED е най-свеж'})")
     # Фамилният ред: fetch → derive → score. Carry диференциалите се раждат
     # тук, преди скоринга (те са context — но дисциплината е една за всички).
     snapshot = derive_series(snapshot)

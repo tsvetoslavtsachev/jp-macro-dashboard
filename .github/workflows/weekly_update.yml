@@ -35,12 +35,28 @@ jobs:
     env:
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       ESTAT_APP_ID: ${{ secrets.ESTAT_APP_ID }}
+      # СОРТР1Й Р1 (06.12.2026): опашката на USDJPY след последната дата на FRED H.10
+      # идва от частното репо price-archive (същият механизъм като macro-satellite:
+      # read PAT, Contents=READ). Няма ли секрет, checkout-ът се прескача и
+      # JP_USDJPY остава само от FRED (редът [archive_tail] в лога го казва).
+      PRICE_ARCHIVE_RO_PAT: ${{ secrets.PRICE_ARCHIVE_RO_PAT }}
+      PRICE_ARCHIVE_ROOT: ${{ github.workspace }}/.price-archive
 
     steps:
       - name: Checkout репозиторий
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Checkout price-archive (само px_usdjpy_daily, само за четене)
+        if: ${{ env.PRICE_ARCHIVE_RO_PAT != '' }}
+        uses: actions/checkout@v4
+        with:
+          repository: tsvetoslavtsachev/price-archive
+          token: ${{ env.PRICE_ARCHIVE_RO_PAT }}
+          path: .price-archive
+          fetch-depth: 1
+          sparse-checkout: archive/px_usdjpy_daily
 
       - name: Настройка на Python
         uses: actions/setup-python@v5

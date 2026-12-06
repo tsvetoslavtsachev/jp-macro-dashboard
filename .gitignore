@@ -9,3 +9,6 @@ venv/
 
 # Клиентските документи НЕ се публикуват (Pages сервира цялата output/; CI прави git add -A)
 output/client_briefs_bg/
+
+# Ценовият архив се checkout-ва в CI за опашката на USDJPY (СОРТР1Й); CI прави git add -A
+.price-archive/

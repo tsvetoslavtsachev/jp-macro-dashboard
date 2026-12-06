@@ -58,6 +58,12 @@ MOF_WEEKLY_FLOWS_CSV = (
 # Преизползва се, не се фетчва наново (мандат INIT-26 раздел 4).
 COT_JPY_CANONICAL = Path(r"C:\Projects\data-core\data\canonical\cot_jpy_net.json")
 
+# Ценовият архив: опашката на USDJPY след последната дата на FRED H.10
+# (СОРТР1Й Р1, 06.12.2026; sources/archive_tail.py). В CI е sparse checkout
+# на частното репо price-archive (weekly_update.yml); липсва ли, серията
+# остава само от FRED и ходът го казва на глас.
+PRICE_ARCHIVE_ROOT = Path(os.environ.get("PRICE_ARCHIVE_ROOT") or r"C:\Projects\price-archive")
+
 # ─── Кеш ─────────────────────────────────────────────────────────────────────
 CACHE_TTL_HOURS_DEFAULT = 12
 CACHE_TTL_DAYS_BY_SCHEDULE = {

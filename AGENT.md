@@ -52,6 +52,13 @@
   регексът приема двете (регресия, хваната на живия пуск).
 - `derived.py` — carry диференциалите; ражда се СЛЕД fetch-а, липсващ
   родител = серията не се ражда (декларира се, не гърми).
+- `archive_tail.py` — опашката от ценовия архив след последната дата на
+  FRED за серия с `archive_tail` в каталога (днес само `JP_USDJPY` ←
+  `px_usdjpy_daily`; H.10 е седмично и закъснява 8+ дни). FRED печели до
+  последната си дата; лепи се в `run._score_everything` преди derive, кешът на
+  FRED остава чист. Коренът е `config.PRICE_ARCHIVE_ROOT` (в CI sparse
+  checkout на частното price-archive с `PRICE_ARCHIVE_RO_PAT`); липсва ли,
+  серията остава от FRED и редът `[archive_tail]` го казва (СОРТР1Й, 06.12.2026).
 
 ### core/ — уредът
 - `primitives.py` — трансформациите + `robust_stats_latest` (10г прозорец,
