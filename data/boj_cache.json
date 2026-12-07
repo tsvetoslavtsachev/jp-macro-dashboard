@@ -2,7 +2,7 @@
   "JP_CA": {
     "source_id": "bp:BPBP6JYNCB",
     "schedule": "monthly",
-    "last_fetched": "2026-12-05T11:00:17.237747",
+    "last_fetched": "2026-12-07T18:06:06.994583",
     "last_observation": "2026-09-01",
     "n_observations": 369,
     "data": {
@@ -380,7 +380,7 @@
   "JP_CGPI": {
     "source_id": "cgpi:PRCG20_2200000000",
     "schedule": "monthly",
-    "last_fetched": "2026-12-05T11:00:17.549813",
+    "last_fetched": "2026-12-07T18:06:07.444102",
     "last_observation": "2026-10-01",
     "n_observations": 82,
     "data": {
@@ -471,7 +471,7 @@
   "JP_TANKAN_LG_MFG": {
     "source_id": "api:CO:TK99F1000601GCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-05T11:00:18.855148",
+    "last_fetched": "2026-12-07T18:06:08.494751",
     "last_observation": "2026-07-01",
     "n_observations": 210,
     "data": {
@@ -690,7 +690,7 @@
   "JP_TANKAN_LG_NONMFG": {
     "source_id": "api:CO:TK99F2000601GCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-05T11:00:19.750260",
+    "last_fetched": "2026-12-07T18:06:09.517434",
     "last_observation": "2026-07-01",
     "n_observations": 174,
     "data": {
@@ -873,7 +873,7 @@
   "JP_TANKAN_PRICE_EXP_1Y": {
     "source_id": "api:CO:TK99F0000204HCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-05T11:00:20.659979",
+    "last_fetched": "2026-12-07T18:06:10.373647",
     "last_observation": "2026-07-01",
     "n_observations": 51,
     "data": {
