@@ -3,19 +3,19 @@
   "schema": "jp-macro-state v1",
   "engine": "robust-z-10y-mad",
   "as_of_date": "2026-12-12",
-  "generated_at": "2026-12-12T10:16:31+00:00",
+  "generated_at": "2026-12-12T17:08:49+00:00",
   "note_bg": "НАБЛЮДЕНИЕ, НЕ СИГНАЛ — уредът наблюдава състояние, не издава сигнал за действие.",
   "executive_summary": {
-    "composite_score": 49.1,
+    "composite_score": 48.7,
     "regime_key": "deteriorating",
     "regime_label_bg": "ВЛОШАВАЩ СЕ",
     "regime_color": "#ff6d00",
     "n_series": 17,
     "n_lenses": 6,
     "temp_count": 1,
-    "k1_ratio": 0.9527,
+    "k1_ratio": 0.9273,
     "composition": "39s6l-8d4c45fc",
-    "tension_sentence": "95% от лещовата енергия се погасява в средното — композитът е по-спокоен от състоянието; тежи кредитът (+7.5 т.), крепи инфлацията (-4.6 т.)."
+    "tension_sentence": "93% от лещовата енергия се погасява в средното — композитът е по-спокоен от състоянието; тежи кредитът (+7.3 т.), крепи инфлацията (-4.7 т.)."
   },
   "lenses": {
     "inflation": {
@@ -34,13 +34,13 @@
       "n_series": 2
     },
     "credit": {
-      "score": 6.9,
-      "health_z": -2.595,
+      "score": 7.5,
+      "health_z": -2.514,
       "n_series": 3
     },
     "external": {
-      "score": 53.4,
-      "health_z": 0.136,
+      "score": 50.0,
+      "health_z": 0.001,
       "n_series": 3
     },
     "property": {
@@ -63,7 +63,7 @@
         "last_date": "2025-10-01"
       }
     ],
-    "as_of": "2026-01-01"
+    "as_of": "2026-04-01"
   },
   "yen_layer": {
     "label_bg": "Йена-слоят",

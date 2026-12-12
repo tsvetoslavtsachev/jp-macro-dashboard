@@ -2,9 +2,9 @@
   "JP_CA": {
     "source_id": "bp:BPBP6JYNCB",
     "schedule": "monthly",
-    "last_fetched": "2026-12-07T18:06:06.994583",
-    "last_observation": "2026-09-01",
-    "n_observations": 369,
+    "last_fetched": "2026-12-12T17:08:41.618131",
+    "last_observation": "2026-10-01",
+    "n_observations": 370,
     "data": {
       "1996-01-01": 341.51732161,
       "1996-02-01": 8609.02695631,
@@ -374,15 +374,16 @@
       "2026-06-01": -90.04325131,
       "2026-07-01": 29199.39880817,
       "2026-08-01": 39930.55669668,
-      "2026-09-01": 23722.97844844
+      "2026-09-01": 23722.97844844,
+      "2026-10-01": 19033.7547558
     }
   },
   "JP_CGPI": {
     "source_id": "cgpi:PRCG20_2200000000",
     "schedule": "monthly",
-    "last_fetched": "2026-12-07T18:06:07.444102",
-    "last_observation": "2026-10-01",
-    "n_observations": 82,
+    "last_fetched": "2026-12-12T17:08:42.010598",
+    "last_observation": "2026-11-01",
+    "n_observations": 83,
     "data": {
       "2020-01-01": 102.1,
       "2020-02-01": 101.7,
@@ -463,15 +464,16 @@
       "2026-05-01": 135.1,
       "2026-06-01": 135.9,
       "2026-07-01": 136.5,
-      "2026-08-01": 136.1,
-      "2026-09-01": 135.8,
-      "2026-10-01": 136.8
+      "2026-08-01": 136.2,
+      "2026-09-01": 135.9,
+      "2026-10-01": 137.2,
+      "2026-11-01": 138.0
     }
   },
   "JP_TANKAN_LG_MFG": {
     "source_id": "api:CO:TK99F1000601GCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-07T18:06:08.494751",
+    "last_fetched": "2026-12-12T17:08:43.408347",
     "last_observation": "2026-07-01",
     "n_observations": 210,
     "data": {
@@ -690,7 +692,7 @@
   "JP_TANKAN_LG_NONMFG": {
     "source_id": "api:CO:TK99F2000601GCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-07T18:06:09.517434",
+    "last_fetched": "2026-12-12T17:08:44.863316",
     "last_observation": "2026-07-01",
     "n_observations": 174,
     "data": {
@@ -873,7 +875,7 @@
   "JP_TANKAN_PRICE_EXP_1Y": {
     "source_id": "api:CO:TK99F0000204HCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-07T18:06:10.373647",
+    "last_fetched": "2026-12-12T17:08:45.861057",
     "last_observation": "2026-07-01",
     "n_observations": 51,
     "data": {
