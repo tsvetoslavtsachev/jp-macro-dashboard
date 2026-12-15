@@ -2,7 +2,7 @@
   "JP_CA": {
     "source_id": "bp:BPBP6JYNCB",
     "schedule": "monthly",
-    "last_fetched": "2026-12-12T17:08:41.618131",
+    "last_fetched": "2026-12-15T00:08:49.397476",
     "last_observation": "2026-10-01",
     "n_observations": 370,
     "data": {
@@ -381,7 +381,7 @@
   "JP_CGPI": {
     "source_id": "cgpi:PRCG20_2200000000",
     "schedule": "monthly",
-    "last_fetched": "2026-12-12T17:08:42.010598",
+    "last_fetched": "2026-12-15T00:08:49.879755",
     "last_observation": "2026-11-01",
     "n_observations": 83,
     "data": {
@@ -473,9 +473,9 @@
   "JP_TANKAN_LG_MFG": {
     "source_id": "api:CO:TK99F1000601GCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-12T17:08:43.408347",
-    "last_observation": "2026-07-01",
-    "n_observations": 210,
+    "last_fetched": "2026-12-15T00:08:51.794899",
+    "last_observation": "2026-10-01",
+    "n_observations": 211,
     "data": {
       "1974-04-01": 8.0,
       "1974-07-01": -18.0,
@@ -686,15 +686,16 @@
       "2025-10-01": 15.0,
       "2026-01-01": 17.0,
       "2026-04-01": 22.0,
-      "2026-07-01": 24.0
+      "2026-07-01": 24.0,
+      "2026-10-01": 27.0
     }
   },
   "JP_TANKAN_LG_NONMFG": {
     "source_id": "api:CO:TK99F2000601GCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-12T17:08:44.863316",
-    "last_observation": "2026-07-01",
-    "n_observations": 174,
+    "last_fetched": "2026-12-15T00:08:53.991043",
+    "last_observation": "2026-10-01",
+    "n_observations": 175,
     "data": {
       "1983-04-01": -6.0,
       "1983-07-01": -5.0,
@@ -869,15 +870,16 @@
       "2025-10-01": 34.0,
       "2026-01-01": 36.0,
       "2026-04-01": 37.0,
-      "2026-07-01": 35.0
+      "2026-07-01": 35.0,
+      "2026-10-01": 36.0
     }
   },
   "JP_TANKAN_PRICE_EXP_1Y": {
     "source_id": "api:CO:TK99F0000204HCQ01000",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-12T17:08:45.861057",
-    "last_observation": "2026-07-01",
-    "n_observations": 51,
+    "last_fetched": "2026-12-15T00:08:56.089470",
+    "last_observation": "2026-10-01",
+    "n_observations": 52,
     "data": {
       "2014-01-01": 1.1,
       "2014-04-01": 1.1,
@@ -929,7 +931,8 @@
       "2025-10-01": 2.1,
       "2026-01-01": 2.2,
       "2026-04-01": 2.3,
-      "2026-07-01": 2.2
+      "2026-07-01": 2.2,
+      "2026-10-01": 2.2
     }
   }
 }
