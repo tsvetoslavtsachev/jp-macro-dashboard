@@ -2,7 +2,7 @@
   "JP_CPI": {
     "source_id": "0003427113?tab=1&cat01=0001&area=00000",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T06:02:01.990066",
+    "last_fetched": "2026-12-26T08:53:36.697611",
     "last_observation": "2026-11-01",
     "n_observations": 683,
     "data": {
@@ -694,7 +694,7 @@
   "JP_CPI_CORE": {
     "source_id": "0003427113?tab=1&cat01=0161&area=00000",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T06:02:03.651597",
+    "last_fetched": "2026-12-26T08:53:37.793747",
     "last_observation": "2026-11-01",
     "n_observations": 683,
     "data": {
@@ -1386,7 +1386,7 @@
   "JP_CPI_CORECORE": {
     "source_id": "0003427113?tab=1&cat01=0178&area=00000",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T06:02:05.450577",
+    "last_fetched": "2026-12-26T08:53:38.784866",
     "last_observation": "2026-11-01",
     "n_observations": 683,
     "data": {
@@ -2078,7 +2078,7 @@
   "JP_CONS_CONF": {
     "source_id": "0003446462?tab=200&cat01=1060",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T06:02:06.249788",
+    "last_fetched": "2026-12-26T08:53:39.409107",
     "last_observation": "2026-10-01",
     "n_observations": 622,
     "data": {
@@ -2709,7 +2709,7 @@
   "JP_HOUSING_STARTS_AREA": {
     "source_id": "0003446462?tab=200&cat01=1050",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T06:02:07.526536",
+    "last_fetched": "2026-12-26T08:53:40.321818",
     "last_observation": "2026-10-01",
     "n_observations": 622,
     "data": {
